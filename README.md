@@ -1,6 +1,6 @@
 <div align="center">
 
-# Gaspard du Reau
+# Code Mania Labs
 
 **Micro & nanotechnologies engineering student**
 
